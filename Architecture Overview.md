@@ -35,4 +35,8 @@ Each node self-updates from the repository on a schedule; a host-level watcher a
 Student browsing data (URLs, titles, optional screenshots) is reported by the extension to **your** ClassGuard server only — never to a third party. Screenshots are captured on trigger (policy flag, keyword match, or explicit staff request), not continuously. See [[PRIVACY|https://github.com/manderson20/classguard/blob/main/PRIVACY.md]] in the repository and the [[Screenshots]] and [[Browser History]] pages.
 
 ---
+
+> _Maintained in the repository (`scripts/wiki/pages`) · published with ClassGuard **v0.14.0**_
+
+---
 _[[Home]] · ClassGuard Help Center_

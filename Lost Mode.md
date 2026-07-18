@@ -3,6 +3,8 @@
 > **Category:** System  
 > **In-app location:** **Admin ▸ Lost-mode** (`/admin/lost-mode`)
 
+> _Last reviewed **2026-06-25** · ClassGuard **v0.13.1**_
+
 Find and lock a lost or stolen Chromebook via the Google Admin SDK — disable or re-enable it remotely, and see its last known network info (access point/SSID) if it has one, via the same data Network Infra uses.
 
 Two real limits worth knowing before relying on this:

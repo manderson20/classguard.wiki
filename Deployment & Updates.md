@@ -41,4 +41,8 @@ Because each node builds from a pinned version, rolling back is scheduling the p
 Configuration and identity material are exported via the encrypted backup workflow before a major change — see [[Backup & Restore|Backup and Restore]]. Restore targets a fresh node; restoring over a populated database is intentionally refused.
 
 ---
+
+> _Maintained in the repository (`scripts/wiki/pages`) · published with ClassGuard **v0.14.0**_
+
+---
 _[[Home]] · ClassGuard Help Center_

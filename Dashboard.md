@@ -3,6 +3,8 @@
 > **Category:** Overview  
 > **In-app location:** **Admin** (`/admin`)
 
+> _Last reviewed **2026-06-25** · ClassGuard **v0.13.1**_
+
 The landing page after logging in as an admin.
 
 - **System status** — live backend health, which node you're on, and its version. Auto-refreshes every 60 seconds.

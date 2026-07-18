@@ -38,4 +38,8 @@ Each area above is an issue **label**. Milestones group issues into phases. Open
 - `area:radius` · `area:monitoring` · `area:extension` · `area:platform` · `area:docs`
 
 ---
+
+> _Maintained in the repository (`scripts/wiki/pages`) · published with ClassGuard **v0.14.0**_
+
+---
 _[[Home]] · ClassGuard Help Center_

@@ -1,8 +1,8 @@
 # ClassGuard Help Center
 
-Welcome to the ClassGuard wiki — the documentation home for administrators, teachers, and contributors. These guides mirror the in-app **Help Center** (reachable from the app sidebar); each page notes the in-app location it documents so you can jump straight to the feature.
+Welcome to the ClassGuard wiki — the documentation home for administrators, teachers, and contributors. These guides mirror the in-app **Help Center**; each page notes the in-app location it documents and when it was last reviewed.
 
-> New here? Start with **[[Dashboard]]** for the admin overview, then browse by area below. Operations and contributor docs are in the sidebar under **Operations**.
+> New here? Start with **[[Dashboard]]**, then browse by area. Operations and contributor docs are in the sidebar under **Operations**; page freshness is on **[[Doc Status]]**.
 
 
 ## 📊 Overview
@@ -52,8 +52,8 @@ Welcome to the ClassGuard wiki — the documentation home for administrators, te
 - **[[Backup & Restore|Backup and Restore]]** — Encrypted export and import of the full system configuration, for migrating to new hardware or recovering from a lost…
 - **[[Bell Schedule]]** — Defines the school day's period times, so other features can eventually reason about "is this 3rd period right now" r…
 - **[[HA Cluster]]** — Multi-server cluster management — node list, VRRP role (MASTER/BACKUP), the shared floating IP, database replication …
-- **[[IPv6]]** — For districts whose ISP doesn't offer native IPv6 — provides IPv6 connectivity via tunneling rather than requiring na…
 - **[[Integrations]]** — Connect external systems — MDM, helpdesk, inventory, and IP management.
+- **[[IPv6]]** — For districts whose ISP doesn't offer native IPv6 — provides IPv6 connectivity via tunneling rather than requiring na…
 - **[[Lost Mode]]** — Find and lock a lost or stolen Chromebook via the Google Admin SDK — disable or re-enable it remotely, and see its la…
 - **[[NTP]]** — Time synchronization status for every configured NTP server, plus visibility into which devices on the network are ac…
 - **[[Reports]]** — On-demand PDF reports for things that aren't just live filtering data — currently IPAM utilization, DNS filtering sum…
@@ -66,7 +66,7 @@ Welcome to the ClassGuard wiki — the documentation home for administrators, te
 
 ## 🔗 In-app page reference
 
-Every admin page in ClassGuard links to its help article. This table maps the in-app path to its wiki page.
+Every admin page links to its help article. This table maps the in-app path to its wiki page.
 
 | In-app location | Path | Wiki page |
 |---|---|---|

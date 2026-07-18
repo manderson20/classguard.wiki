@@ -35,4 +35,8 @@ Two layers, meant to be used together:
 When creating HTTP-agent items in Zabbix, leave the "Convert to JSON" preprocessing option **off** — it wraps the response body and breaks the JSONPath that extracts each metric.
 
 ---
+
+> _Maintained in the repository (`scripts/wiki/pages`) · published with ClassGuard **v0.14.0**_
+
+---
 _[[Home]] · ClassGuard Help Center_
