@@ -15,7 +15,7 @@ The network access control layer — BYOD Wi-Fi (Google-credential auth gated by
 ## 📈 Monitoring
 
 - Zabbix server upgrade and dashboard import validation
-- Scheduled backups with a retention policy and UI
+- ~~Scheduled backups with a retention policy and UI~~ — shipped in v0.17.0 ([[Backup & Restore|Backup and Restore]])
 - Restore-runbook rehearsal on a fresh node pair
 
 See [[Monitoring & Wallboard]].
@@ -39,7 +39,7 @@ Each area above is an issue **label**. Milestones group issues into phases. Open
 
 ---
 
-> _Maintained in the repository (`scripts/wiki/pages`) · published with ClassGuard **v0.14.0**_
+> _Maintained in the repository (`scripts/wiki/pages`) · published with ClassGuard **v0.17.0**_
 
 ---
 _[[Home]] · ClassGuard Help Center_
