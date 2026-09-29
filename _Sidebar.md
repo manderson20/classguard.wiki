@@ -11,7 +11,9 @@
 **🎓 Classroom**
 - [[Lockdown Tests]]
 - [[My Classes]]
+- [[My Filters]]
 - [[Penalty Box]]
+- [[Phone Directory]]
 
 **🛡️ Policies & Safety**
 - [[AI Classifier]]

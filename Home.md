@@ -15,8 +15,10 @@ Welcome to the ClassGuard wiki — the documentation home for administrators, te
 ## 🎓 Classroom
 
 - **[[Lockdown Tests]]** — Locks selected students to a single test page — typically a Google Form — for the duration of a test, so they can't b…
-- **[[My Classes]]** — A teacher's own classes and lessons — start a live lesson, see which students are currently active, and jump into Pen…
-- **[[Penalty Box]]** — Students with restricted internet access — placed here manually by a teacher, or automatically by a policy violation …
+- **[[My Classes]]** — Your classes and live class sessions: start a class, see what students are browsing, restrict or lock their browsers,…
+- **[[My Filters]]** — My Filters is where you save lists of allowed websites for Focus mode.
+- **[[Penalty Box]]** — Penalty Box blocks a student's web browsing until someone releases them.
+- **[[Phone Directory]]** — A searchable list of staff phone extensions, so you can look up a colleague, classroom or office without leaving Clas…
 
 ## 🛡️ Policies & Safety
 
@@ -112,5 +114,7 @@ Every admin page links to its help article. This table maps the in-app path to i
 | Admin ▸ Users | `/admin/users` | [[Users]] |
 | Admin ▸ VPN | `/admin/vpn` | [[VPN]] |
 | Classes | `/classes` | [[My Classes]] |
+| Filters | `/filters` | [[My Filters]] |
 | Lockdown | `/lockdown` | [[Lockdown Tests]] |
 | Penalty-box | `/penalty-box` | [[Penalty Box]] |
+| Phone-directory | `/phone-directory` | [[Phone Directory]] |
