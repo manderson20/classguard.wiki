@@ -23,6 +23,7 @@ See [[Monitoring & Wallboard]].
 ## 🛡️ Extension & Safety
 
 - Extension rollout testing against a scoped test OU before wider deployment
+- Lockdown Tests beyond Chromebooks: Safe Exam Browser for Mac and Windows laptops, with Chromebooks keeping the extension soft lock (research and device testing phase)
 - Ongoing tuning of keyword and category filtering
 
 ## ⚙️ Platform & HA
@@ -39,7 +40,7 @@ Each area above is an issue **label**. Milestones group issues into phases. Open
 
 ---
 
-> _Maintained in the repository (`scripts/wiki/pages`) · published with ClassGuard **v0.17.0**_
+> _Maintained in the repository (`scripts/wiki/pages`) · published with ClassGuard **v0.17.11**_
 
 ---
 _[[Home]] · ClassGuard Help Center_

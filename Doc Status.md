@@ -1,6 +1,6 @@
 # Doc Status
 
-Generated for **ClassGuard v0.17.0**. Each help page records the software version that last changed it (bumped automatically whenever the article is edited in the in-app Help Center). A page flagged ⚠️ has drifted 2+ minor releases behind current and is worth a review.
+Generated for **ClassGuard v0.17.11**. Each help page records the software version that last changed it (bumped automatically whenever the article is edited in the in-app Help Center). A page flagged ⚠️ has drifted 2+ minor releases behind current and is worth a review.
 
 > To refresh this wiki after a release, see `scripts/wiki/README.md` in the repository.
 
@@ -10,11 +10,11 @@ Generated for **ClassGuard v0.17.0**. Each help page records the software versio
 | [[Screen Time]] | Overview | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
 | [[Staff Analytics]] | Overview | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
 | [[Users]] | Overview | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
-| [[Lockdown Tests]] | Classroom | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
-| [[My Classes]] | Classroom | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
+| [[Lockdown Tests]] | Classroom | 2026-09-29 | v0.17.11 | ✅ current |
+| [[My Classes]] | Classroom | 2026-09-29 | v0.17.11 | ✅ current |
 | [[Penalty Box]] | Classroom | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
 | [[AI Classifier]] | Policies & Safety | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
-| [[Blocklists]] | Policies & Safety | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
+| [[Blocklists]] | Policies & Safety | 2026-09-29 | v0.17.11 | ✅ current |
 | [[Browser History]] | Policies & Safety | 2026-07-28 | v0.17.0 | ✅ current |
 | [[Categories]] | Policies & Safety | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
 | [[Chat Audit]] | Policies & Safety | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
@@ -38,7 +38,7 @@ Generated for **ClassGuard v0.17.0**. Each help page records the software versio
 | [[RADIUS / NAC|RADIUS NAC]] | DNS & Network | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
 | [[Backup & Restore|Backup and Restore]] | System | 2026-07-28 | v0.17.0 | ✅ current |
 | [[Bell Schedule]] | System | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
-| [[HA Cluster]] | System | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
+| [[HA Cluster]] | System | 2026-09-29 | v0.17.11 | ✅ current |
 | [[Integrations]] | System | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
 | [[IPv6]] | System | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
 | [[Lost Mode]] | System | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
@@ -61,4 +61,4 @@ Maintained in the repository (`scripts/wiki/pages`) and re-published each releas
 - [[Roadmap]]
 
 ---
-_⚠️ 41 page(s) need review: Dashboard, Screen Time, Staff Analytics, Users, Lockdown Tests, My Classes, Penalty Box, AI Classifier, Blocklists, Categories, Chat Audit, Device View Audit, Filter Bypass Alerts, Filter Simulator, Groups, Impersonation Audit, Policies, Safety Alerts, Screenshots, Unblock Requests, DHCP, DNS Records, DNS Stats, IPAM, Network Infra, Network Tools, Phone System, RADIUS / NAC, Bell Schedule, HA Cluster, Integrations, IPv6, Lost Mode, NTP, Reports, Roles & Permissions, Roster Sync, Security Scan, Settings, System Health, VPN_
+_⚠️ 37 page(s) need review: Dashboard, Screen Time, Staff Analytics, Users, Penalty Box, AI Classifier, Categories, Chat Audit, Device View Audit, Filter Bypass Alerts, Filter Simulator, Groups, Impersonation Audit, Policies, Safety Alerts, Screenshots, Unblock Requests, DHCP, DNS Records, DNS Stats, IPAM, Network Infra, Network Tools, Phone System, RADIUS / NAC, Bell Schedule, Integrations, IPv6, Lost Mode, NTP, Reports, Roles & Permissions, Roster Sync, Security Scan, Settings, System Health, VPN_
