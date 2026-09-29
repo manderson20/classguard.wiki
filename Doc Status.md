@@ -1,6 +1,6 @@
 # Doc Status
 
-Generated for **ClassGuard v0.17.11**. Each help page records the software version that last changed it (bumped automatically whenever the article is edited in the in-app Help Center). A page flagged ⚠️ has drifted 2+ minor releases behind current and is worth a review.
+Generated for **ClassGuard v0.17.12**. Each help page records the software version that last changed it (bumped automatically whenever the article is edited in the in-app Help Center). A page flagged ⚠️ has drifted 2+ minor releases behind current and is worth a review.
 
 > To refresh this wiki after a release, see `scripts/wiki/README.md` in the repository.
 
@@ -11,9 +11,9 @@ Generated for **ClassGuard v0.17.11**. Each help page records the software versi
 | [[Staff Analytics]] | Overview | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
 | [[Users]] | Overview | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
 | [[Lockdown Tests]] | Classroom | 2026-09-29 | v0.17.11 | ✅ current |
-| [[My Classes]] | Classroom | 2026-09-29 | v0.17.11 | ✅ current |
+| [[My Classes]] | Classroom | 2026-09-29 | v0.17.12 | ✅ current |
 | [[My Filters]] | Classroom | 2026-09-29 | v0.17.11 | ✅ current |
-| [[Penalty Box]] | Classroom | 2026-09-29 | v0.17.11 | ✅ current |
+| [[Penalty Box]] | Classroom | 2026-09-29 | v0.17.12 | ✅ current |
 | [[Phone Directory]] | Classroom | 2026-09-29 | v0.17.11 | ✅ current |
 | [[AI Classifier]] | Policies & Safety | 2026-06-25 | v0.13.1 | ⚠️ 4 minors behind |
 | [[Blocklists]] | Policies & Safety | 2026-09-29 | v0.17.11 | ✅ current |

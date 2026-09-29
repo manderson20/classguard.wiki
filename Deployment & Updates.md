@@ -47,7 +47,7 @@ Configuration and identity material are exported via the encrypted backup workfl
 
 ---
 
-> _Maintained in the repository (`scripts/wiki/pages`) · published with ClassGuard **v0.17.11**_
+> _Maintained in the repository (`scripts/wiki/pages`) · published with ClassGuard **v0.17.12**_
 
 ---
 _[[Home]] · ClassGuard Help Center_

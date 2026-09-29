@@ -40,7 +40,7 @@ Each area above is an issue **label**. Milestones group issues into phases. Open
 
 ---
 
-> _Maintained in the repository (`scripts/wiki/pages`) · published with ClassGuard **v0.17.11**_
+> _Maintained in the repository (`scripts/wiki/pages`) · published with ClassGuard **v0.17.12**_
 
 ---
 _[[Home]] · ClassGuard Help Center_

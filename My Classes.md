@@ -3,16 +3,16 @@
 > **Category:** Classroom  
 > **In-app location:** **Classes** (`/classes`)
 
-> _Last reviewed **2026-09-29** · ClassGuard **v0.17.11**_
+> _Last reviewed **2026-09-29** · ClassGuard **v0.17.12**_
 
 Your classes and live class sessions: start a class, see what students are browsing, restrict or lock their browsers, and review past sessions.
 
 **My Classes.** One card per class, with a **Lesson active** badge while it's running. Rosters are normally filled by **Roster Sync**, not built by hand. If you see **No classes assigned yet**, ask your administrator.
 
 **A class's page.**
-- **Roster** — each student, the site they're on right now, and **Restrict**, which places them in **Penalty Box** until released there.
+- **Roster** — each student, the site they're on right now, and **Restrict** / **Release** for **Penalty Box**. Restricted students show **Restricted**.
 - **Class History** — past sessions. Click one to see every student's browsing during it, and a **Blocked** entry to see why.
-- **Auto-start lessons from the bell schedule** — only offered when the class has a period assigned. A session then starts by itself when that period begins, unless one is already running.
+- **Auto-start lessons from the bell schedule** — only offered when the class has a period assigned. A **Monitor only** session then starts by itself when that period begins (unless one is already running) and ends by itself when the period ends. You can switch it to **Focus** during class.
 
 **Starting a class.** Click **▶ Start Class**, optionally name the session, and pick a mode:
 - **Monitor only** — students keep their normal school filtering; you just watch.
@@ -26,11 +26,12 @@ The toolbar also has **Launch Lesson** (a published ClassPulse lesson), **Pick S
 
 **Show Screens** (a toggle, remembered per browser) adds a live thumbnail of each student's screen to their card, refreshed every few seconds. Click a thumbnail (or **Full Screen**) to open the enlarged **Live View**, refreshed about every 1.5 seconds, with **Lock**, **Unlock**, **Close Current Tab**, **Open URL** and **Message** controls, the student's **open tabs** (each can be closed individually), and their browsing history for the current class. Opening a student's screen is recorded in **Device View Audit**.
 
-**Ending class.** **End Class** lifts Focus restrictions and unlocks locked screens. It doesn't release **Penalty Box** or end a **Lockdown Test** — end those separately. Classes never end on their own. Auto-started sessions begin in **Focus** with no sites listed (all browsing blocked) until you change the mode.
+**Ending class.** **End Class** lifts Focus restrictions and unlocks locked screens. It doesn't release **Penalty Box** or end a **Lockdown Test** — end those separately. Classes you start run until you click **End Class**; auto-started ones also end at the end of their period.
 
 **Good to know.**
 - Activity, screens and controls need the student's device online with the ClassGuard extension. The **online** count only includes students who've browsed since you opened the page.
-- During a **Focus** class, a restricted student can still reach the class's allowed sites.
+- A student in **Penalty Box** stays restricted during a **Focus** class; they don't get the class's allowed sites.
+- A card's **Lock** / **Unlock** shows the student's real lock state, even after you reload the page.
 
 ---
 _[[Home]] · [[🎓 Classroom|Home#classroom]] · ClassGuard Help Center_
